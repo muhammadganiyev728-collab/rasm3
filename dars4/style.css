@@ -1,0 +1,107 @@
+/* Umumiy sozlamalar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif; /* Asosiy shrift */
+}
+
+body {
+    background-color: #ffffff;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header va Footer */
+.header, .footer {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 15px 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #999;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+/* Sarlavha qismi */
+.main-title {
+    font-size: 64px;
+    font-weight: bold;
+    text-align: center;
+    margin: 80px 0;
+    line-height: 1.1;
+}
+
+/* Grid sistema */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 ta ustun */
+    gap: 40px 30px; /* Qator va ustunlar orasidagi masofa */
+    margin-bottom: 100px;
+}
+
+/* Kartochkalar */
+.card {
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px; /* Rasmni burchaklarini yumaloq qilish */
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.card p {
+    font-size: 13px;
+    color: #777;
+    padding: 0 10px;
+}
+
+/* Mobil moslashuvchanlik (Responsive) */
+@media (max-width: 900px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr); /* Planşetlarda 2 ta ustun */
+    }
+}
+
+@media (max-width: 600px) {
+    .services-grid {
+        grid-template-columns: 1fr; /* Telefonda 1 ta ustun */
+    }
+    .main-title {
+        font-size: 40px;
+    }
+}
